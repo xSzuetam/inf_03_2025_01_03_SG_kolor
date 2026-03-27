@@ -1,0 +1,4 @@
+1. SELECT data FROM `imieniny` WHERE imiona like '%karola%';
+2. SELECT imiona FROM `imieniny` WHERE data = "05-04"
+3. SELECT count(*) FROM `imieniny` WHERE imiona like "%mir%"
+4. ALTER TABLE `imieniny` ADD `zyczenia` VARCHAR(500) NOT NULL AFTER `imiona`;
